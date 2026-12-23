@@ -1,4 +1,4 @@
-# Citipest Website – BCPC201 Group [group number]
+# Citipest Website – BCPC201 Group One
 
 **Live site:** https://judeappiah94-lang.github.io/citipest-website/
 
@@ -12,13 +12,14 @@
 | 1 | Repository lead | Jude Appiah Kubi | 10341784 | judeappiah94-lang |
 | 2 | Content and client liaison | Prince Selorm Boateng | 10337182 | boaprincek1-bot |
 | 3 | HTML developer 1 (Home) | Mawunyo Kubi | 10336706 | MawunyoDev |
-| 4 | HTML developer 2 (About) | Princess Selasie | 10343011 | Princess491 |
+| 4 | HTML developer 2 (About) | Jude Appiah Kubi | 10341784 | judeappiah94-lang |
 | 5 | HTML developer 3 (Contact and 404) | Senam Awuye | 10341564 | senamawuye16-crypto |
 | 6 | CSS developer 1 (colours and fonts) | Kojo Fosu | 10341574 | yungbossy8-byte |
 | 7 | CSS developer 2 (layout) | Kesse Lewis | 10337312 | lewiskesse |
-| 8 | Accessibility and quality tester | Famous Kodjo Atsu | 10342216 | Faemous-Dev |
-| 9 | Documentation lead | Jude Appiah Kubi | 10341784 | judeappiah94-lang |
-| 10 | Presentation coordinator | Godwin Kweku | 10341567 | godwinkweku4-lab |
+| 8 | Accessibility tester | Famous Kodjo Atsu | 10342216 | Faemous-Dev |
+| 9 | Quality tester | Princess Selasie | 10343011 | Princess491 |
+| 10 | Documentation lead | Godwin Kweku | 10341567 | godwinkweku4-lab |
+| 11 | Presentation coordinator | Vivian Ofori | 10349879 | oforivivian2023-oss |
 
 ## Files
 - `index.html`, `about.html`, `contact.html`: the main pages
@@ -44,9 +45,9 @@ These are Lighthouse mobile scores.
 
 Home page size: about 18 KB
 
-W3C validator errors: [run validator.w3.org on each page]
+W3C validator errors: none on the Home, About and Contact pages
 
-Phones tested on mobile data: 1. [phone model] 2. [phone model]
+Phones tested on mobile data: 1. iPhone 12 2. iPhone 17 Pro Max. The photos, WhatsApp button and Call button worked on both.
 
 ## Image sources and consent
 The photos were cropped from flyers supplied by Citipest.
@@ -65,7 +66,7 @@ We used Claude (by Anthropic) to:
 - fill in this README from details the group supplied
 - run Lighthouse, HTML and link checks
 
-[Describe in your own words what the group changed, checked and tested.]
+The group tested the live site on an iPhone 12 and an iPhone 17 Pro Max, and checked the Home, About and Contact pages with the W3C validator.
 
 ## Handover plan (domain, accounts and ownership)
 [Agree this with the client before keeping it.]
