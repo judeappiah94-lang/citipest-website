@@ -18,7 +18,7 @@
 | 7 | CSS developer 2 (layout) | Kesse Lewis | 10337312 | lewiskesse |
 | 8 | Accessibility and quality tester | Famous Kodjo Atsu | 10342216 | Faemous-Dev |
 | 9 | Documentation lead | Jude Appiah Kubi | 10341784 | judeappiah94-lang |
-| 10 | Presentation coordinator | [name] | [ID] | [username] |
+| 10 | Presentation coordinator | Godwin Kweku | 10341567 | godwinkweku4-lab |
 
 ## Files
 - `index.html`, `about.html`, `contact.html`: the main pages
