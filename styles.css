@@ -1,0 +1,96 @@
+/* Citipest: one stylesheet for every page. Phone styles come first. */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+/* Brand colours: change them here and the whole site follows */
+:root {
+  --green-dark: #12472A;
+  --green: #1E6B3C;
+  --green-pale: #EAF4EC;
+  --line: #BFD8C5;
+  --ink: #17251C;
+  --white: #FFFFFF;
+  --radius: .5rem;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--white);
+}
+
+h1, h2, h3 { line-height: 1.2; color: var(--green-dark); text-wrap: balance; }
+h1 { font-size: 2.125rem; margin: 0 0 1rem; }
+h2 { font-size: 1.5rem; margin: 0 0 1rem; }
+h3 { font-size: 1.1875rem; margin: 0 0 .5rem; }
+p { max-width: 60ch; margin: 0 0 1rem; }
+a { color: var(--green); }
+img { max-width: 100%; height: auto; display: block; border-radius: var(--radius); }
+
+.container { width: min(100% - 2rem, 68rem); margin-inline: auto; }
+.section { padding-block: 2.5rem; }
+.band { background: var(--green-pale); }
+.lead { font-size: 1.1875rem; }
+
+/* Accessibility: skip link and a visible outline for keyboard users */
+.skip-link { position: absolute; left: -999px; }
+.skip-link:focus { left: 1rem; top: 1rem; background: var(--white); padding: .5rem 1rem; z-index: 10; }
+a:focus-visible { outline: 3px solid var(--green-dark); outline-offset: 3px; }
+.hero a:focus-visible, .site-footer a:focus-visible { outline-color: var(--white); }
+
+/* Header and navigation */
+.site-header { border-bottom: 1px solid var(--line); }
+.header-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 1.5rem; padding-block: .5rem; }
+.brand { color: var(--green-dark); font-size: 1.5rem; font-weight: 800; text-decoration: none; padding-block: .25rem; }
+nav ul { display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
+nav a { display: inline-block; padding: .625rem 0; font-weight: 600; text-decoration: none; border-bottom: 3px solid transparent; }
+nav a:hover, nav a[aria-current="page"] { border-bottom-color: var(--green); }
+
+/* Hero */
+.hero { background: var(--green-dark); color: var(--white); padding-block: 2.5rem; }
+.hero h1 { color: var(--white); }
+.hero h1 span { display: inline-block; } /* keeps each short sentence on one line */
+
+/* Buttons */
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.button {
+  display: inline-block; padding: .75rem 1.25rem;
+  border: 2px solid var(--green); border-radius: var(--radius);
+  background: var(--green); color: var(--white);
+  font-weight: 600; text-decoration: none;
+}
+.button:hover { background: var(--green-dark); }
+.button-plain { background: var(--white); color: var(--green); }
+.button-plain:hover { background: var(--green-pale); }
+.button-light { background: var(--white); border-color: var(--white); color: var(--green-dark); }
+.button-light:hover { background: var(--green-pale); }
+.button-outline { background: transparent; border-color: var(--white); }
+.button-outline:hover { background: var(--green); }
+
+/* Service cards, photos and contact details */
+.card { border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem; }
+.card p { margin-bottom: .5rem; }
+.card a { display: inline-block; padding-block: .375rem; font-weight: 600; }
+.photo-grid { margin-bottom: 1.5rem; }
+figure { margin: 0; }
+figcaption { padding-top: .5rem; }
+.detail-grid h2 { font-size: 1.1875rem; margin-bottom: .25rem; }
+.detail-grid a { display: inline-block; padding-block: .375rem; }
+
+.ticks { padding-left: 1.25rem; margin: 0 0 1.5rem; }
+.ticks li::marker { color: var(--green); }
+
+.services { margin: 0; }
+.services div { padding-block: 1rem; border-top: 1px solid var(--line); }
+.services dt { font-weight: 700; color: var(--green-dark); }
+.services dd { margin: 0; max-width: 60ch; }
+
+/* Footer */
+.site-footer { background: var(--green-dark); color: var(--white); padding-block: 2rem; }
+.site-footer a { display: inline-block; color: var(--white); padding-block: .5rem; }
+.site-footer p { margin: .5rem 0 0; }
+address { font-style: normal; }
+
