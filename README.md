@@ -4,7 +4,7 @@
 
 **Repository:** https://github.com/judeappiah94-lang/citipest-website
 
-**Client:** Citipest, [contact person]. Fumigation, tree cutting, gardening and mowing at Atomic Down, near Salem Church. Phone: 056 012 3717 (also WhatsApp) and 024 781 9523.
+**Client:** Citipest. Contact person: Francis Appiah Kubi. Fumigation, tree cutting, gardening and mowing at Atomic Down, near Salem Church. Phone: 056 012 3717 (also WhatsApp) and 024 781 9523.
 
 ## Team and roles
 | No. | Role | Name | Student ID | GitHub username |
@@ -54,9 +54,9 @@ The photos were cropped from flyers supplied by Citipest.
 
 | File | Source | Who took it | Date | Who gave consent |
 |------|--------|-------------|------|------------------|
-| `images/fumigation.webp` | Citipest flyer | [name] | [date] | [name] |
-| `images/tree-cutting.webp` | Citipest flyer | [name] | [date] | [name, and the worker shown] |
-| `images/garden-spraying.webp` | Citipest flyer | [name] | [date] | [name] |
+| `images/fumigation.webp` | Citipest flyer | A Citipest worker | 2025 | Citipest's CEO, 2025 |
+| `images/tree-cutting.webp` | Citipest flyer | A Citipest worker | 2025 | Citipest's CEO, 2025. The worker shown also agreed. |
+| `images/garden-spraying.webp` | Citipest flyer | A Citipest worker | 2025 | Citipest's CEO, 2025 |
 
 ## AI assistance disclosure
 We used Claude (by Anthropic) to:
@@ -69,7 +69,7 @@ We used Claude (by Anthropic) to:
 The group tested the live site on an iPhone 12 and an iPhone 17 Pro Max, and checked the Home, About and Contact pages with the W3C validator.
 
 ## Handover plan (domain, accounts and ownership)
-[Agree this with the client before keeping it.]
+Citipest has agreed to this plan.
 - Any domain name and the final GitHub account will be in Citipest's name, not a student's.
 - The repository is on a student's account for now and will be transferred to Citipest's account at handover.
 - We will show the client how to edit text using the steps above.
