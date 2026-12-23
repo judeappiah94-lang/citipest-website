@@ -54,6 +54,7 @@ nav a:hover, nav a[aria-current="page"] { border-bottom-color: var(--green); }
 .hero h1 { color: var(--white); }
 .hero h1 span { display: inline-block; } /* keeps each short sentence on one line */
 .hero-grid { display: grid; gap: 2rem; }
+.hero-grid img { width: 100%; max-width: 26rem; }
 
 /* Buttons */
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; }
@@ -76,7 +77,8 @@ nav a:hover, nav a[aria-current="page"] { border-bottom-color: var(--green); }
 .card { border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem; }
 .card p { margin-bottom: .5rem; }
 .card a { display: inline-block; padding-block: .375rem; font-weight: 600; }
-.photo-grid { margin-bottom: 1.5rem; }
+.photo-grid { margin-bottom: 1.5rem; max-width: 48rem; }
+.photo-grid img { width: 100%; }
 figure { margin: 0; }
 figcaption { padding-top: .5rem; }
 .detail-grid h2 { font-size: 1.1875rem; margin-bottom: .25rem; }
