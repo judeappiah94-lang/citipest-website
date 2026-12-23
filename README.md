@@ -9,7 +9,7 @@
 ## Team and roles
 | No. | Role | Name | Student ID | GitHub username |
 |-----|------|------|------------|-----------------|
-| 1 | Repository lead | [name] | [ID] | judeappiah94-lang |
+| 1 | Repository lead | Jude Appiah Kubi | 10341784 | judeappiah94-lang |
 | 2 | Content and client liaison | Prince Selorm Boateng | 10337182 | boaprincek1-bot |
 | 3 | HTML developer 1 (Home) | Mawunyo Kubi | 10336706 | MawunyoDev |
 | 4 | HTML developer 2 (About) | [name] | [ID] | Princess491 |
@@ -17,7 +17,7 @@
 | 6 | CSS developer 1 (colours and fonts) | Kojo Fosu | 10341574 | yungbossy8-byte |
 | 7 | CSS developer 2 (layout) | Kesse Lewis | 10337312 | lewiskesse |
 | 8 | Accessibility and quality tester | Famous Kodjo Atsu | 10342216 | Faemous-Dev |
-| 9 | Documentation lead | [name] | [ID] | judeappiah94-lang |
+| 9 | Documentation lead | Jude Appiah Kubi | 10341784 | judeappiah94-lang |
 | 10 | Presentation coordinator | [name] | [ID] | [username] |
 
 ## Files
