@@ -12,7 +12,7 @@
 | 1 | Repository lead | Jude Appiah Kubi | 10341784 | judeappiah94-lang |
 | 2 | Content and client liaison | Prince Selorm Boateng | 10337182 | boaprincek1-bot |
 | 3 | HTML developer 1 (Home) | Mawunyo Kubi | 10336706 | MawunyoDev |
-| 4 | HTML developer 2 (About) | [name] | [ID] | Princess491 |
+| 4 | HTML developer 2 (About) | Princess Selasie | 10343011 | Princess491 |
 | 5 | HTML developer 3 (Contact and 404) | Senam Awuye | 10341564 | senamawuye16-crypto |
 | 6 | CSS developer 1 (colours and fonts) | Kojo Fosu | 10341574 | yungbossy8-byte |
 | 7 | CSS developer 2 (layout) | Kesse Lewis | 10337312 | lewiskesse |
